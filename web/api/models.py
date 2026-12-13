@@ -83,7 +83,7 @@ class JobCreateRequest(BaseModel):
     )
 
     # Main settings
-    clips: int = Field(7, ge=1, le=30, description="Number of clips to generate")
+    clips: int = Field(3, ge=1, le=3, description="Number of clips to generate")
     ratio: AspectRatio = Field(AspectRatio.RATIO_9_16, description="Output aspect ratio")
     source_height: str = Field("max", description="Source download max height")
     render_height: str = Field("1080", description="Target output height")
@@ -223,7 +223,7 @@ class SettingsRequest(BaseModel):
     hf_token: Optional[str] = None
     nvidia_api_key: Optional[str] = None
     # Defaults
-    default_clips: Optional[int] = None
+    default_clips: Optional[int] = Field(None, ge=1, le=3)
     default_ratio: Optional[AspectRatio] = None
     default_font_style: Optional[FontStyle] = None
     default_whisper_model: Optional[str] = None
@@ -243,7 +243,7 @@ class SettingsResponse(BaseModel):
     vllm_api_key_set: bool = False
     vllm_model: str = ""
     local_max_tokens: int = 4096
-    default_clips: int = 7
+    default_clips: int = 3
     default_ratio: str = "9:16"
     default_font_style: str = "HORMOZI"
     default_whisper_model: str = "large-v3"

@@ -213,7 +213,7 @@ def build_config_from_payload(
         source_platform=source_platform,
         yt_cookies=str(cookie_path) if cookie_path else None,
         url_youtube=payload.get("url"),
-        jumlah_clip=payload.get("clips", 7),
+        jumlah_clip=payload.get("clips", 3),
         pilihan_rasio=payload.get("ratio", "9:16"),
         download_source_height=source_height,
         render_output_height=render_height,

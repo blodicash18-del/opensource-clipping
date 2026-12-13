@@ -38,3 +38,8 @@ logs/
 
 # YouTube Tracker local database
 youtube_tracker/*.sqlite3
+
+# Open Source Clipping Studio local files
+node_modules/
+backup_limite_3_clips/
+backend.log

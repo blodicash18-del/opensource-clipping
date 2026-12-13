@@ -76,7 +76,7 @@ async def get_settings() -> SettingsResponse:
         vllm_api_key_set=bool(vllm_key),
         vllm_model=vllm_model,
         local_max_tokens=local_max_tokens,
-        default_clips=int(env.get("DEFAULT_CLIPS", "7")),
+        default_clips=int(env.get("DEFAULT_CLIPS", "3")),
         default_ratio=env.get("DEFAULT_RATIO", "9:16"),
         default_font_style=env.get("DEFAULT_FONT_STYLE", "HORMOZI"),
         default_whisper_model=env.get("DEFAULT_WHISPER_MODEL", "large-v3"),

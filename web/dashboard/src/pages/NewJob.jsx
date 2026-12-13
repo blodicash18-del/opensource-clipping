@@ -17,7 +17,7 @@ function NewJob() {
   const [reuseJobId, setReuseJobId] = useState('')
 
   // Config
-  const [clips, setClips] = useState(7)
+  const [clips, setClips] = useState(3)
   const [ratio, setRatio] = useState('9:16')
   const [source, setSource] = useState('youtube')
   const [fontStyle, setFontStyle] = useState('HORMOZI')
@@ -281,7 +281,7 @@ function NewJob() {
             <h4>🎯 Basic Settings</h4>
             <div className="form-group">
               <label className="form-label">Number of Clips</label>
-              <input className="form-input" type="number" min="1" max="30" value={clips} onChange={(e) => setClips(parseInt(e.target.value) || 7)} />
+              <input className="form-input" type="number" min="1" max="3" value={clips} onChange={(e) => setClips(parseInt(e.target.value) || 3)} />
             </div>
             <div className="form-group">
               <label className="form-label">Aspect Ratio</label>
